@@ -1,8 +1,8 @@
-# Wilke Atlas
+# Atlas Prime
 
 ### Practical software. Useful knowledge. Dependable automation.
 
-Wilke Atlas is a software and research initiative founded by Brandon Wilke. We build tools that help people find useful information, reduce repetitive work, and turn ideas into usable results.
+Atlas Prime is a software and research ecosystem founded by Brandon Wilke. We develop connected intelligence, practical tools and useful public resources to help people find information, reduce repetitive work and turn ideas into usable results.
 
 Our work connects software development, structured publishing and AI-assisted workflows. We focus on clear interfaces, traceable sources and systems that can explain what happened when something fails.
 
@@ -17,7 +17,7 @@ Public demonstrations include their source and testing scope. Community guides i
 
 ## Products in development
 
-**Atlas Prime** is being developed to connect conversation, retained knowledge and permitted actions across an owner's devices. Current work focuses on dependable task execution, useful memory, device integration and recovery.
+**The Atlas Prime assistant** is being developed to connect conversation, retained knowledge and permitted actions across an owner's devices. Current work focuses on dependable task execution, useful memory, device integration and recovery.
 
 **Universal PGP** is our publishing system for reusable data, useful pages and maintained resource collections. Its current engine-to-renderer integration powers public comparisons; broader publishing integrations and the full user experience remain in development.
 
